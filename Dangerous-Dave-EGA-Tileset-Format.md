@@ -104,7 +104,6 @@ To understand how they contribute to the pixels' colors, look at the binary form
 of those numbers, arranged two bytes per row:
 
 ```
-#!text
 0123456789ABCDEF column
 0000000000000000 intensity
 1111111011101111 red
